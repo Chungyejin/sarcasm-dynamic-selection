@@ -75,7 +75,6 @@
 최종 실험은 10개 split(`data/splits/split_00` ~ `split_09`)을 사용하며, `src/data/create_splits_repetidos.py`가 생성한다. 자세한 내용은 `src/data/README.md`를 참고한다.
 
 - seed를 0, 1, 2, … 순서로 돌려 **수락 기준을 통과한 처음 10개**를 사용한다. 기준: DSEL과 Test가 각각 120~240개 발화, 비꼼 비율 40~60%
-- **기준이 필요한 이유**: MUStARD++는 화자가 27명뿐이고 편차가 크다(CHANDLER 한 명이 157개 발화, 76%가 비꼼). 통제하지 않으면 seed 0~9에서 DSEL이 49~365개, Test의 비꼼 비율이 27~60%로 들쭉날쭉했다.
 - 수락된 seed: 8, 18, 30, 45, 46, 48, 70, 96, 100, 111 (총 112개 seed 시도)
 
 | | Train | DSEL | Test |
