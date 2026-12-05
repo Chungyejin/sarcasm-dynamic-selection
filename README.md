@@ -61,6 +61,8 @@
                              |
           10개 split 집계 + 통계 검정
 ```
+<img width="1302" height="611" alt="image" src="https://github.com/user-attachments/assets/0b0026c0-a73d-40e3-908a-eaf7020413e5" />
+
 
 | 데이터 구간 | 역할 |
 |---|---|
