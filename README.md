@@ -1,6 +1,6 @@
 # 멀티모달 비꼼(Sarcasm) 탐지를 위한 동적 분류기 선택
 
-> PUCPR *Experiência Criativa: Projeto Transformador II* 팀 프로젝트 (Equipe 7)
+> PUCPR *Experiência Criativa: Projeto Transformador II* 팀 프로젝트 (4인)
 
 ## 30초 요약
 
