@@ -74,7 +74,7 @@
 
 최종 실험은 10개 split(`data/splits/split_00` ~ `split_09`)을 사용하며, `src/data/create_splits_repetidos.py`가 생성한다. 자세한 내용은 `src/data/README.md`를 참고한다.
 
-- seed를 0, 1, 2, … 순서로 돌려 **수락 기준을 통과한 처음 10개**를 사용한다. 기준: DSEL과 Test가 각각 120~240개 발화, 비꼼 비율 40~60%
+- seed를 0, 1, 2, … 순서로 돌려 **수락 기준을 통과한 처음 10개**를 사용한다. 
 - 수락된 seed: 8, 18, 30, 45, 46, 48, 70, 96, 100, 111 (총 112개 seed 시도)
 
 | | Train | DSEL | Test |
